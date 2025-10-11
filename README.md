@@ -2,6 +2,7 @@
 
 This repository contains the official implementation for the paper "From Learning to Mastery: Achieving Safe and Efficient Real-World Autonomous Driving with Human-in-the-Loop Reinforcement Learning" (H-DSAC).
 
+## [[**arXiv**]](https://arxiv.org/abs/2510.06038)
 ---
 
 ### 🎥 Demonstration Video
